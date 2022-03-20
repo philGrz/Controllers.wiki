@@ -1,4 +1,4 @@
 Standard network cable provide an easy way to connect to external closed loop stepper
 
-![T-CNC_Connections](https://user-images.githubusercontent.com/94231529/159177474-20d3b814-098f-4146-a4e4-36bd187a63ce.png)
+![T-CNC_Stepper_Connection](https://user-images.githubusercontent.com/94231529/159177492-0f736d04-825f-4ea0-a863-acb8bf041b6f.png)
 
