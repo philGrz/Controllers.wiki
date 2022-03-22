@@ -2,3 +2,7 @@ Standard network cable provide an easy way to connect to external closed loop st
 
 ![T-CNC_Stepper_Connection](https://user-images.githubusercontent.com/94231529/159177492-0f736d04-825f-4ea0-a863-acb8bf041b6f.png)
 
+The data are transferred over a twisted pair of the network cable.
+
+STEP and DIR are driven differential at +5V level
+EN and FLT are single ended to ground
