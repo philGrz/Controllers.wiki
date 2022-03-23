@@ -4,6 +4,6 @@ Standard network cable provide an easy way to connect to external closed loop st
 
 The data are transferred over a twisted pair of the network cable.
 
-STEP and DIRECTION are driven differential at +5V level.
+STEP and DIRECTION are driven differential at +5V level for enhanced clock rate.
 
 ENABLE and FAULT are single ended to ground.
